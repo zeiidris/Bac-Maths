@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="fr" data-section="math">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bac Mathématiques · Bacothèque Tunisie</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="icone.svg">
+<script defer src="catalogue.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<header><div class="shell top">
+<a href="index.html" class="brand"><img src="icone.svg" width="38" height="38" alt="">Bacothèque</a>
+<nav><button id="all" aria-pressed="true"><i data-i="library"></i>Épreuves</button><button id="fav" aria-pressed="false"><i data-i="bookmark"></i>Favoris <span id="favcount"></span></button></nav>
+<div class="tools"><button id="about" title="Aide et sources" aria-label="Aide et sources"><i data-i="help"></i></button><button id="night" title="Changer de thème" aria-label="Changer de thème"><i data-i="moon"></i></button></div>
+</div></header>
+<main class="shell">
+<section class="hero">
+<div class="heroText"><div class="kicker"><svg width="23" height="16" viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" rx="2.5" fill="#ee243e"/><circle cx="15" cy="10" r="6" fill="white"/><circle cx="15" cy="10" r="4.5" fill="#ee243e"/><circle cx="16.25" cy="10" r="3.7" fill="white"/><path fill="#ee243e" d="M14 10l4.5 -1.6 -2.8 4.1v-5l2.8 4.1z"/></svg>Baccalauréat tunisien</div>
+<h1>Bac Mathématiques</h1>
+<div id="stats"></div></div>
+<img class="art" src="illustration.svg" alt="">
+</section>
+<section id="library" aria-label="Catalogue des épreuves">
+<div class="filters">
+<label class="field search"><i data-i="search"></i><input type="search" id="query" aria-label="Rechercher une épreuve" placeholder="Rechercher une épreuve…" autocomplete="off"><kbd>/</kbd></label>
+<label class="field"><i data-i="layers"></i><select id="subject" aria-label="Matière"><option value="">Toutes les matières</option></select><i data-i="down"></i></label>
+<label class="field"><i data-i="calendar"></i><select id="year" aria-label="Année"><option value="">Toutes les années</option></select><i data-i="down"></i></label>
+<button id="only" aria-pressed="false" title="Afficher les épreuves avec un corrigé PDF local"><span class="toggle"></span>Avec corrigé PDF</button>
+</div>
+<div class="bar"><div id="sessions" aria-label="Session"></div><div class="result"><span id="count" aria-live="polite"></span><button id="reset" hidden>Réinitialiser</button><button id="sort" title="Inverser l’ordre des années">Année <i data-i="sort"></i></button></div></div>
+<div id="rows"></div>
+</section>
+<footer><span>Bacothèque &nbsp; / &nbsp; Bac Mathématiques</span><button id="sources">Aide et sources <i data-i="help"></i></button></footer>
+</main>
+<dialog id="viewer" aria-labelledby="docTitle"><div class="dialogTop"><div><strong id="docTitle"></strong><small id="docInfo"></small></div><button class="close" aria-label="Fermer"><i data-i="close"></i></button></div><div class="docBar"><div id="switch"></div><div class="docLinks"><a id="open" target="_blank" rel="noopener" title="Ouvrir dans un nouvel onglet"><i data-i="external"></i>Ouvrir</a><a id="download" download><i data-i="download"></i>Télécharger</a></div></div><iframe id="pdf" title="Lecture du PDF"></iframe><div class="docFoot"><span id="docSize"></span><a id="origin" target="_blank" rel="noopener">Source en ligne <i data-i="external"></i></a></div></dialog>
+<dialog id="help" aria-labelledby="helpTitle"><div class="dialogTop"><strong id="helpTitle">À propos de Bac Mathématiques</strong><button class="close" aria-label="Fermer"><i data-i="close"></i></button></div>
+<article><p id="coverage"></p>
+<h3>Consulter les épreuves</h3><p>Les PDF s’ouvrent sans connexion. Gardez le dossier du site entier, y compris le dossier <b>pdf</b>. Si l’aperçu reste vide, choisissez « Ouvrir » ou « Télécharger ».</p>
+<p>Activez <b>Avec corrigé PDF</b> pour voir les sujets accompagnés d’une correction locale. Le bouton « Corrigé » apparaît lorsqu’un corrigé est disponible. Certaines matières ne sont évaluées qu’à la session principale.</p>
+<p>Choisissez <b>Info pratique</b> pour retrouver les séances d’informatique par année, date et horaire. Cette sélection désactive le filtre « Avec corrigé PDF ». Les séances sont issues des <a href="https://www.kiteb.net/education/informatique/bac/" target="_blank" rel="noopener">archives de Kiteb</a>. Les années 2020 et 2021 ne figurent pas dans cette collection pratique.</p>
+<p>Les favoris sont enregistrés dans ce navigateur.</p>
+<h3>Origine des documents</h3><p>Les sujets et corrigés proviennent de <a href="http://www.bacweb.tn/" target="_blank" rel="noopener">BacWeb</a> et d’<a href="https://www.orientini.com/" target="_blank" rel="noopener">Orientini</a>. Des corrections de mathématiques proviennent aussi de <a href="https://www.love-mathematics.com/2026/11/bac-math-section-mathematiques.html" target="_blank" rel="noopener">Love Mathematics</a>.</p>
+<p>Cette collection indépendante est incomplète. Les documents les plus anciens et les corrigés récents sont particulièrement concernés. Les corrigés proposés par des enseignants ne constituent pas un barème officiel.</p>
+</article></dialog>
+</body></html>
