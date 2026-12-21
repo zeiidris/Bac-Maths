@@ -30,7 +30,8 @@ function read(s,d){try{return JSON.parse(localStorage.getItem(key+s))??d}catch{r
 function save(s,v){try{localStorage.setItem(key+s,JSON.stringify(v))}catch{}}
 function theme(d){document.documentElement.classList.toggle('dark',d);$('night').innerHTML=icon(d?'sun':'moon');save('theme',d)}
 theme(read('theme',false)); $('night').onclick=()=>theme(!document.documentElement.classList.contains('dark'));
-const favorites=new Set(read('fav',[])), byID=new Map(data.map(d=>[d.id,d])), years=[...new Set(data.map(d=>d.y))];
+const byID=new Map(data.map(d=>[d.id,d])), years=[...new Set(data.map(d=>d.y))];
+const favorites=new Set(read('fav',[]).filter(id=>byID.has(id)));
 const subjects=new Map(data.map(d=>[d.m,d.name]));
 const papers=data.filter(d=>d.s).length,corrections=new Set(data.map(d=>d.c).filter(Boolean)).size;
 $('stats').innerHTML=[['calendar',years.at(-1)+' – '+years[0]],['file',papers+' sujets'],['check',corrections+' corrigés PDF']].map(([i,t])=>'<span>'+icon(i)+t+'</span>').join('');
@@ -42,7 +43,7 @@ let session=location.hash==='#pratique'?'pratique':'',only=false,starred=false,a
 
 const normal=t=>t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 const colors=[['#eae9ff','#5544b5'],['#dff5ef','#087962'],['#fff0d9','#ad6108'],['#e4efff','#255bc2'],['#ffe7ee','#bb3c6a'],['#f1e6fe','#8443bb']];
-const badges={math:['∑',3],physique:['flask',0],svt:['leaf',1],info:['code',2],philo:['columns',0],arabe:['ض',1],his_geo:['globe',2],francais:['pen',3],anglais:['Aa',4],pensee:['book',5]};
+const badges={math:['∑',3],physique:['flask',0],svt:['leaf',1],info:['code',2],philo:['columns',0],arabe:['ض',1],francais:['pen',3],anglais:['Aa',4],pensee:['book',5]};
 function badge(d){
  const [symbol,n]=badges[d.m]||['book',d.name.length%6];
  return '<span class="badge" aria-hidden="true" style="--tint:'+colors[n][0]+';--ink:'+colors[n][1]+'">'+(paths[symbol]?icon(symbol):symbol)+'</span>';
@@ -75,7 +76,7 @@ function groups(items){
 function pressed(id,v){$(id).setAttribute('aria-pressed',v)}
 function render(){
  const q=normal($('query').value).replace(/\b(?:epreuves?|sujets?|de|des|d|l|du|la|le|les|bac)\b/g,' ').replace(/\b(informatique|pratique)s\b/g,'$1').trim().split(/\s+/),subject=$('subject').value,year=$('year').value;
- const matches=data.filter(d=>(!starred||favorites.has(d.id))&&(!session||session===d.t)&&(!subject||d.m===subject)&&(!year||d.y==year)&&q.every(t=>normal([d.name,d.y,d.m,sessions[d.t],d.variant,d.variant.replaceAll(' ',''),d.topic,d.t==='pratique'?'tp info pratique séance':d.m==='info'?'théorie théorique':'',d.m==='math'?'maths':d.m==='his_geo'?'histoire geo hg':d.m==='physique'?'physique chimie':''].join(' ')).includes(t)));
+ const matches=data.filter(d=>(!starred||favorites.has(d.id))&&(!session||session===d.t)&&(!subject||d.m===subject)&&(!year||d.y==year)&&q.every(t=>normal([d.name,d.y,d.m,sessions[d.t],d.variant,d.variant.replaceAll(' ',''),d.topic,d.t==='pratique'?'tp info pratique séance':d.m==='info'?'théorie théorique':'',d.m==='math'?'maths':d.m==='physique'?'physique chimie':''].join(' ')).includes(t)));
  const filtered=only?matches.filter(d=>d.c&&d.s):matches;
  const excluded=only&&matches.length>0&&!filtered.length;
  if(asc)filtered.sort((a,b)=>a.y-b.y);

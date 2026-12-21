@@ -7626,30 +7626,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/principale2008/NR/math/education_artistique.pdf"
  },
  {
-  "id": "2008-principale-hist-AR",
-  "y": 2008,
-  "t": "principale",
-  "m": "hist",
-  "name": "Histoire",
-  "variant": "Ancien régime",
-  "topic": "",
-  "s": "pdf/2008/2008-principale-hist-AR-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/principale2008/AR/math/hist.pdf"
- },
- {
-  "id": "2008-principale-geo-AR",
-  "y": 2008,
-  "t": "principale",
-  "m": "geo",
-  "name": "Géographie",
-  "variant": "Ancien régime",
-  "topic": "",
-  "s": "pdf/2008/2008-principale-geo-AR-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/principale2008/AR/math/geo.pdf"
- },
- {
   "id": "2008-controle-math-AR",
   "y": 2008,
   "t": "controle",
@@ -8066,30 +8042,6 @@ const data = [
   "sSource": "http://www.bacweb.tn/bac/principale2007/math/theatre.pdf"
  },
  {
-  "id": "2007-principale-hist",
-  "y": 2007,
-  "t": "principale",
-  "m": "hist",
-  "name": "Histoire",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2007/2007-principale-hist-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/principale2007/math/hist.pdf"
- },
- {
-  "id": "2007-principale-geo",
-  "y": 2007,
-  "t": "principale",
-  "m": "geo",
-  "name": "Géographie",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2007/2007-principale-geo-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/bac/principale2007/math/geo.pdf"
- },
- {
   "id": "2007-controle-math",
   "y": 2007,
   "t": "controle",
@@ -8338,30 +8290,6 @@ const data = [
   "s": "pdf/2006/2006-principale-theatre-sujet.pdf",
   "sPages": 3,
   "sSource": "http://www.bacweb.tn/math/theatre/2006/principale/enonce/theatre.pdf"
- },
- {
-  "id": "2006-principale-hist",
-  "y": 2006,
-  "t": "principale",
-  "m": "hist",
-  "name": "Histoire",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2006/2006-principale-hist-sujet.pdf",
-  "sPages": 3,
-  "sSource": "http://www.bacweb.tn/math/histoire/2006/principale/enonce/hist.pdf"
- },
- {
-  "id": "2006-principale-geo",
-  "y": 2006,
-  "t": "principale",
-  "m": "geo",
-  "name": "Géographie",
-  "variant": "",
-  "topic": "",
-  "s": "pdf/2006/2006-principale-geo-sujet.pdf",
-  "sPages": 1,
-  "sSource": "http://www.bacweb.tn/math/geographie/2006/principale/enonce/geo.pdf"
  },
  {
   "id": "2006-controle-math",
@@ -8731,36 +8659,6 @@ const data = [
   "s": "pdf/2005/2005-principale-theatre-sujet.pdf",
   "sPages": 3,
   "sSource": "http://www.bacweb.tn/math/theatre/2005/principale/enonce/theatre.pdf"
- },
- {
-  "id": "2005-principale-hist",
-  "y": 2005,
-  "t": "principale",
-  "m": "hist",
-  "name": "Histoire",
-  "variant": "",
-  "topic": "",
-  "c": "pdf/2005/2005-principale-hist-corrige.pdf",
-  "cPages": 2,
-  "cSource": "http://www.bacweb.tn/math/histoire/2005/principale/corrige/histoire_corriges.pdf",
-  "s": "pdf/2005/2005-principale-hist-sujet.pdf",
-  "sPages": 1,
-  "sSource": "http://www.bacweb.tn/math/histoire/2005/principale/enonce/histoire.pdf"
- },
- {
-  "id": "2005-principale-geo",
-  "y": 2005,
-  "t": "principale",
-  "m": "geo",
-  "name": "Géographie",
-  "variant": "",
-  "topic": "",
-  "c": "pdf/2005/2005-principale-geo-corrige.pdf",
-  "cPages": 2,
-  "cSource": "http://www.bacweb.tn/math/geographie/2005/principale/corrige/geo_corriges.pdf",
-  "s": "pdf/2005/2005-principale-geo-sujet.pdf",
-  "sPages": 2,
-  "sSource": "http://www.bacweb.tn/math/geographie/2005/principale/enonce/geo.pdf"
  },
  {
   "id": "2005-controle-math",
